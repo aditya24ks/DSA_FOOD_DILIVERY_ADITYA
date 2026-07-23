@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ProgressIndicator?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<StackPane prefHeight="700.0" prefWidth="1050.0" style="-fx-background-color: #121212;" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controller.SplashController">
+   <children>
+      <VBox alignment="CENTER" spacing="25.0">
+         <children>
+            <!-- Zomato red logo simulation -->
+            <Label style="-fx-text-fill: #e23744; -fx-font-weight: 900;" text="zomato">
+               <font>
+                  <Font size="72.0" />
+               </font>
+            </Label>
+            <Label style="-fx-text-fill: #ffffff; -fx-font-weight: bold;" text="Never Have A Bad Meal">
+               <font>
+                  <Font size="18.0" />
+               </font>
+            </Label>
+            <ProgressIndicator prefHeight="45.0" prefWidth="45.0" style="-fx-progress-color: #e23744; -fx-padding: 20px 0 0 0;" />
+            <Label style="-fx-text-fill: #757575;" text="Connecting to database, please wait..." />
+         </children>
+      </VBox>
+   </children>
+</StackPane>
